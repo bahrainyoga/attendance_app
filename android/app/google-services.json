@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "767128135352",
+    "project_id": "attendanceapp-23fed",
+    "storage_bucket": "attendanceapp-23fed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767128135352:android:e8cb6d1a508f11e392364d",
+        "android_client_info": {
+          "package_name": "com.example.attendance_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp1uUQpbxhid7knzUALn9TaisIYRcaHIE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
